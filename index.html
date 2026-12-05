@@ -7,6 +7,7 @@
 <meta name="description" content="SRIDIN Global Exports supplies Indian spices, rice, vegetables and more to importers worldwide. Request a quote and samples.">
 <meta property="og:title" content="SRIDIN Global Exports">
 <meta property="og:description" content="Authentic Indian spices, rice and vegetables, exported to importers worldwide.">
+<link rel="icon" href="images/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -29,8 +30,9 @@ section{padding:68px 0}
 .btn-line{border:2px solid var(--green);color:var(--green)}
 header{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line);z-index:10}
 header .wrap{display:flex;justify-content:space-between;align-items:center;height:64px}
-.logo{font-family:var(--head);font-weight:700;font-size:1.25rem;color:var(--ink);text-decoration:none;letter-spacing:.02em}
+.logo{display:flex;align-items:center;gap:10px;font-family:var(--head);font-weight:700;font-size:1.25rem;color:var(--ink);text-decoration:none;letter-spacing:.02em}
 .logo small{display:block;font:500 .68rem var(--body);color:var(--green);letter-spacing:.12em;margin-top:-4px}
+.logo-img{width:44px;height:44px;border-radius:50%;object-fit:cover;border:2px solid var(--saffron);background:#fff;flex-shrink:0}
 nav{display:flex;gap:22px;align-items:center}
 nav a{color:var(--ink);text-decoration:none;font-size:.95rem;font-weight:500}
 nav .btn{color:var(--ink);padding:9px 16px}
@@ -89,7 +91,7 @@ footer b{color:var(--ink);display:block}
 
 <header>
   <div class="wrap">
-    <a class="logo" href="#top">SRIDIN<small>GLOBAL EXPORTS</small></a>
+    <a class="logo" href="#top"><img class="logo-img" src="images/logo.png" alt="SRIDIN Global Exports logo" width="44" height="44" onerror="this.style.display='none'"><span>SRIDIN<small>GLOBAL EXPORTS</small></span></a>
     <nav>
       <a href="#products">Products</a>
       <a href="#process">How we ship</a>
@@ -227,9 +229,9 @@ footer b{color:var(--ink);display:block}
 /* ===== EDIT THIS BLOCK ===== */
 const CONFIG = {
   whatsapp: "918072280688",              // country code + number, no + or spaces
-  phone: "+91 8072280688",
-  email: "sridinglobalexports@gmail.com",        // replace with your real email
-  registrations: "IEC| GSTIN",
+  phone: "+918072280688",
+  email: "sridinglobalexports.com",        // replace with your real email
+  registrations: "IEC | GSTIN",
   products: [
     { name:"Spices", color:"#d4af5a", origin:"Kerala, Tamil Nadu, Andhra Pradesh, Gujarat, Rajasthan",
       items:["Turmeric (whole and powder)","Black pepper","Dry red chilli","Cumin and coriander","Cardamom and cloves"],
